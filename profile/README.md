@@ -391,6 +391,57 @@ sequenceDiagram
 
 ---
 
+## Founded by
+
+<div align="center">
+<sub>Three co-founders, one product. Built from Canada, shipping to creators and brands worldwide.</sub>
+</div>
+
+<br />
+
+<table align="center">
+  <tr>
+    <td align="center" width="33%" valign="top">
+      <h3>Brian Wallack</h3>
+      <sub><b>Co-founder &middot; Chief Executive Officer</b></sub>
+      <br /><br />
+      <a href="https://www.linkedin.com/in/brian-wallack-a83562303/">
+        <img src="https://img.shields.io/badge/LinkedIn-brian--wallack-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=1a1a1a" alt="Brian on LinkedIn" />
+      </a>
+      <br />
+      <a href="https://www.instagram.com/brianwallack/">
+        <img src="https://img.shields.io/badge/Instagram-%40brianwallack-E07A5F?style=for-the-badge&logo=instagram&logoColor=white&labelColor=1a1a1a" alt="Brian on Instagram" />
+      </a>
+    </td>
+    <td align="center" width="33%" valign="top">
+      <h3>Lucas Krawczak</h3>
+      <sub><b>Co-founder &middot; Chief Technology Officer</b></sub>
+      <br /><br />
+      <a href="https://www.linkedin.com/in/lucaskrawczak/">
+        <img src="https://img.shields.io/badge/LinkedIn-lucaskrawczak-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=1a1a1a" alt="Lucas on LinkedIn" />
+      </a>
+      <br />
+      <a href="https://www.instagram.com/thelucasdevexperiment/">
+        <img src="https://img.shields.io/badge/Instagram-%40thelucasdevexperiment-E07A5F?style=for-the-badge&logo=instagram&logoColor=white&labelColor=1a1a1a" alt="Lucas on Instagram" />
+      </a>
+    </td>
+    <td align="center" width="33%" valign="top">
+      <h3>Jaden Versluis</h3>
+      <sub><b>Co-founder &middot; Chief Operating &amp; Marketing Officer</b></sub>
+      <br /><br />
+      <a href="https://www.linkedin.com/in/jaden-versluis-00875a211/">
+        <img src="https://img.shields.io/badge/LinkedIn-jaden--versluis-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=1a1a1a" alt="Jaden on LinkedIn" />
+      </a>
+      <br />
+      <a href="https://www.instagram.com/jaden.versluis/">
+        <img src="https://img.shields.io/badge/Instagram-%40jaden.versluis-E07A5F?style=for-the-badge&logo=instagram&logoColor=white&labelColor=1a1a1a" alt="Jaden on Instagram" />
+      </a>
+    </td>
+  </tr>
+</table>
+
+---
+
 ## Get in
 
 <div align="center">
