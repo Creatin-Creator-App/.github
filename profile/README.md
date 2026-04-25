@@ -6,21 +6,21 @@
 <div align="center">
 
 <a href="https://creatin.ca">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=12,20,24&height=240&section=header&text=Creatin&fontSize=88&fontAlignY=38&fontColor=ffffff&desc=Where%20creators%20and%20brands%20build%20together&descAlign=50&descAlignY=62&descSize=18&animation=fadeIn" alt="Creatin" width="100%" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:E07A5F,100:3B82F6&height=240&section=header&text=Creatin&fontSize=88&fontAlignY=38&fontColor=ffffff&desc=Where%20creators%20and%20brands%20build%20together&descAlign=50&descAlignY=62&descSize=18&animation=fadeIn" alt="Creatin" width="100%" />
 </a>
 
 <br />
 
 <a href="https://creatin.ca">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&duration=2800&pause=900&color=8B5CF6&center=true&vCenter=true&width=720&lines=Swipe.+Pitch.+Partner.+Get+paid.;A+two-sided+marketplace+for+the+creator+economy.;Funded+campaigns+%E2%80%A2+Verified+partnerships+%E2%80%A2+Stripe+Connect+payouts." alt="tagline" />
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&duration=2800&pause=900&color=E07A5F&center=true&vCenter=true&width=720&lines=Swipe.+Pitch.+Partner.+Get+paid.;A+two-sided+marketplace+for+the+creator+economy.;Funded+campaigns+%E2%80%A2+Verified+partnerships+%E2%80%A2+Stripe+Connect+payouts." alt="tagline" />
 </a>
 
 <br /><br />
 
-<a href="https://creatin.ca"><img src="https://img.shields.io/badge/Live-creatin.ca-DB2777?style=for-the-badge&logo=vercel&logoColor=white" alt="Live site"></a>
-<img src="https://img.shields.io/badge/Status-Production-22c55e?style=for-the-badge" alt="Status">
-<img src="https://img.shields.io/badge/Built_with-Supabase_%2B_React_%2B_Expo-6D28D9?style=for-the-badge&logo=supabase&logoColor=white" alt="Stack">
-<img src="https://img.shields.io/badge/Made_in-Canada%20%F0%9F%8D%81-EF4444?style=for-the-badge" alt="Made in Canada">
+<a href="https://creatin.ca"><img src="https://img.shields.io/badge/Live-creatin.ca-E07A5F?style=for-the-badge&logo=vercel&logoColor=white" alt="Live site"></a>
+<img src="https://img.shields.io/badge/Status-Production-3B82F6?style=for-the-badge" alt="Status">
+<img src="https://img.shields.io/badge/Built_with-Supabase_%2B_React_%2B_Expo-1a1a1a?style=for-the-badge&logo=supabase&logoColor=3FCF8E" alt="Stack">
+<img src="https://img.shields.io/badge/Made_in-Canada%20%F0%9F%8D%81-E07A5F?style=for-the-badge" alt="Made in Canada">
 
 </div>
 
@@ -346,15 +346,46 @@ sequenceDiagram
 
 ---
 
-## Org pulse
+## By the numbers
 
 <div align="center">
 
-<img src="https://github-readme-stats.vercel.app/api?username=Creatin-Creator-App&show_icons=true&theme=tokyonight&hide_border=true&title_color=DB2777&icon_color=8B5CF6&text_color=c9d1d9&bg_color=0d1117" alt="Org stats" height="170" />
-&nbsp;
-<img src="https://github-readme-streak-stats.herokuapp.com?user=Creatin-Creator-App&theme=tokyonight&hide_border=true&background=0d1117&ring=DB2777&fire=F59E0B&currStreakLabel=8B5CF6" alt="Streak" height="170" />
+<table>
+  <tr>
+    <td align="center" width="20%">
+      <h2>3</h2>
+      <sub><b>Social platforms</b><br/>Instagram · TikTok · YouTube</sub>
+    </td>
+    <td align="center" width="20%">
+      <h2>72+</h2>
+      <sub><b>Edge functions</b><br/>Deno on Supabase</sub>
+    </td>
+    <td align="center" width="20%">
+      <h2>236</h2>
+      <sub><b>SQL migrations</b><br/>RLS-enforced schema</sub>
+    </td>
+    <td align="center" width="20%">
+      <h2>2</h2>
+      <sub><b>Native surfaces</b><br/>Web + iOS/Android</sub>
+    </td>
+    <td align="center" width="20%">
+      <h2>4%</h2>
+      <sub><b>Creator fee</b><br/>Brands pay 0% platform fee</sub>
+    </td>
+  </tr>
+</table>
 
-<sub>Most repos are private; org-level activity reflects the public surface only.</sub>
+<br />
+
+<img src="https://img.shields.io/github/followers/Creatin-Creator-App?style=for-the-badge&logo=github&logoColor=white&label=Followers&labelColor=1a1a1a&color=E07A5F" alt="Followers" />
+&nbsp;
+<a href="https://github.com/Creatin-Creator-App"><img src="https://img.shields.io/badge/Org-Creatin--Creator--App-3B82F6?style=for-the-badge&logo=github&logoColor=white&labelColor=1a1a1a" alt="Org" /></a>
+&nbsp;
+<a href="https://creatin.ca"><img src="https://img.shields.io/website?url=https%3A%2F%2Fcreatin.ca&style=for-the-badge&label=creatin.ca&labelColor=1a1a1a&up_color=3B82F6&up_message=online" alt="Site status" /></a>
+
+<br /><br />
+
+<sub>Most repos are private — public stats only reflect the open surface. The numbers above are the substantive ones.</sub>
 
 </div>
 
@@ -365,15 +396,15 @@ sequenceDiagram
 <div align="center">
 
 <a href="https://creatin.ca">
-  <img src="https://img.shields.io/badge/%E2%86%92%20Try%20Creatin-creatin.ca-DB2777?style=for-the-badge&labelColor=0d1117" alt="Try Creatin" />
+  <img src="https://img.shields.io/badge/%E2%86%92%20Try%20Creatin-creatin.ca-E07A5F?style=for-the-badge&labelColor=1a1a1a" alt="Try Creatin" />
 </a>
 &nbsp;
 <a href="mailto:hello@creatin.ca">
-  <img src="https://img.shields.io/badge/%E2%9C%89%20Partnerships-hello%40creatin.ca-8B5CF6?style=for-the-badge&labelColor=0d1117" alt="Email" />
+  <img src="https://img.shields.io/badge/%E2%9C%89%20Partnerships-hello%40creatin.ca-3B82F6?style=for-the-badge&labelColor=1a1a1a" alt="Email" />
 </a>
 &nbsp;
 <a href="https://github.com/Creatin-Creator-App">
-  <img src="https://img.shields.io/badge/%E2%98%85%20Follow%20on-GitHub-181717?style=for-the-badge&logo=github&logoColor=white&labelColor=0d1117" alt="Follow" />
+  <img src="https://img.shields.io/badge/%E2%98%85%20Follow%20on-GitHub-181717?style=for-the-badge&logo=github&logoColor=white&labelColor=1a1a1a" alt="Follow" />
 </a>
 
 </div>
@@ -382,7 +413,7 @@ sequenceDiagram
 
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=12,20,24&height=120&section=footer" width="100%" alt="" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:3B82F6,100:E07A5F&height=120&section=footer" width="100%" alt="" />
 
 <sub>Built in Canada &nbsp;·&nbsp; <code>creatin.ca</code> &nbsp;·&nbsp; © Creatin</sub>
 
