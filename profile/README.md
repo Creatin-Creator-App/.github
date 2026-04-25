@@ -402,6 +402,9 @@ sequenceDiagram
 <table align="center">
   <tr>
     <td align="center" width="33%" valign="top">
+      <a href="https://www.instagram.com/brianwallack/">
+        <img src="https://raw.githubusercontent.com/Creatin-Creator-App/.github/main/profile/assets/founders/brian.png" width="140" height="140" alt="Brian Wallack" />
+      </a>
       <h3>Brian Wallack</h3>
       <sub><b>Co-founder &middot; Chief Executive Officer</b></sub>
       <br /><br />
@@ -414,6 +417,9 @@ sequenceDiagram
       </a>
     </td>
     <td align="center" width="33%" valign="top">
+      <a href="https://www.instagram.com/thelucasdevexperiment/">
+        <img src="https://raw.githubusercontent.com/Creatin-Creator-App/.github/main/profile/assets/founders/lucas.png" width="140" height="140" alt="Lucas Krawczak" />
+      </a>
       <h3>Lucas Krawczak</h3>
       <sub><b>Co-founder &middot; Chief Technology Officer</b></sub>
       <br /><br />
@@ -426,6 +432,9 @@ sequenceDiagram
       </a>
     </td>
     <td align="center" width="33%" valign="top">
+      <a href="https://www.instagram.com/jaden.versluis/">
+        <img src="https://raw.githubusercontent.com/Creatin-Creator-App/.github/main/profile/assets/founders/jaden.png" width="140" height="140" alt="Jaden Versluis" />
+      </a>
       <h3>Jaden Versluis</h3>
       <sub><b>Co-founder &middot; Chief Operating &amp; Marketing Officer</b></sub>
       <br /><br />
